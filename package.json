@@ -26,7 +26,12 @@
       "source-map-js": "1.2.2",
       "nanoid": "3.3.18",
       "postcss": "8.5.23",
-      "parse5": "8.1.1"
+      "parse5": "8.1.1",
+      "domutils": "^4.1.0"
+    },
+    "patchedDependencies": {
+      "cheerio-select@2.1.0": "patches/cheerio-select@2.1.0.patch",
+      "css-select@5.2.2": "patches/css-select@5.2.2.patch"
     }
   }
 }
