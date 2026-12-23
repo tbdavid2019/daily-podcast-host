@@ -14,7 +14,7 @@
     "@aws-sdk/client-s3": "^3.821.0",
     "@echristian/edge-tts": "^0.0.14",
     "ai": "^5.0.52",
-    "bullmq": "^5.56.1",
+    "bullmq": "^6.9.0",
     "cheerio": "^1.1.2",
     "ioredis": "^5.7.0",
     "pg": "^8.16.3",
